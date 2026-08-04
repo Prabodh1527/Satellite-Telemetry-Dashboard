@@ -1,0 +1,286 @@
+.dashboard-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-height: 100vh;
+  padding: 1.25rem 1.4rem 2rem;
+}
+
+.dashboard-hero {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 1.2rem;
+  align-items: stretch;
+}
+
+.hero-copy {
+  padding: 2rem;
+  border-radius: 1.8rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(125, 209, 255, 0.18);
+  box-shadow: 0 26px 80px rgba(0, 0, 0, 0.16);
+}
+
+.hero-label {
+  display: inline-flex;
+  margin-bottom: 1rem;
+  color: var(--accent-yellow);
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-family: var(--font-header);
+  font-size: clamp(2rem, 3.5vw, 3.6rem);
+  letter-spacing: 0.08em;
+  line-height: 1.05;
+}
+
+.hero-copy p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  max-width: 56ch;
+  margin-top: 1rem;
+  line-height: 1.8;
+}
+
+.hero-summary {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.hero-card {
+  background: linear-gradient(180deg, rgba(60, 137, 255, 0.16), rgba(7, 10, 28, 0.88));
+  border: 1px solid rgba(125, 209, 255, 0.14);
+  border-radius: 1.4rem;
+  padding: 1.3rem 1.4rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.hero-card span {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.hero-card strong {
+  color: var(--text-primary);
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.hero-card--accent {
+  background: linear-gradient(180deg, rgba(255, 204, 74, 0.18), rgba(15, 20, 50, 0.95));
+  border-color: rgba(255, 204, 74, 0.22);
+}
+
+.dashboard-controls {
+  display: flex;
+  justify-content: center;
+}
+
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+.dashboard-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.dashboard-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.dashboard-panel {
+  border-radius: 1.8rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(125, 209, 255, 0.16);
+  box-shadow: 0 26px 80px rgba(0, 0, 0, 0.14);
+  overflow: hidden;
+}
+
+.panel-highlight {
+  padding: 1.35rem;
+}
+
+.dashboard-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.panel-split {
+  padding: 1.35rem;
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.top-control-bar {
+  width: min(100%, 1280px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: center;
+  padding: 1.4rem;
+  border-radius: 1.6rem;
+  background: rgba(7, 18, 32, 0.96);
+  border: 1px solid rgba(125, 209, 255, 0.14);
+}
+
+.brand-pill, .mission-data-pill {
+  border: 1px solid rgba(125, 209, 255, 0.16);
+  padding: 1rem 1.15rem;
+  border-radius: 16px;
+  background: rgba(5, 13, 28, 0.92);
+  min-width: 150px;
+}
+
+.top-control-buttons {
+  justify-self: center;
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.primary-btn, .secondary-btn {
+  width: 132px;
+  border-radius: 999px;
+  padding: 0.95rem 1rem;
+  font-weight: 700;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, rgba(125, 209, 255, 0.94), rgba(67, 144, 255, 0.96));
+  color: #041b2e;
+}
+
+.secondary-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(125, 209, 255, 0.12);
+}
+
+.status-badge {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(125, 209, 255, 0.12);
+  padding: 1rem 1.1rem;
+  min-width: 180px;
+}
+
+.mission-control-panel {
+  padding: 1.35rem 1.5rem;
+}
+
+.telemetry-panel, .real-time-graphs, .gps-tracking-map, .orientation-visualization, .live-camera-feed, .error-monitoring-panel, .mission-status-card {
+  padding: 1.35rem 1.45rem;
+}
+
+.mission-control-panel .command-grid {
+  grid-template-columns: 1fr;
+}
+
+.command-card {
+  background: rgba(10, 22, 45, 0.82);
+  border: 1px solid rgba(125, 209, 255, 0.12);
+  padding: 1.2rem;
+  border-radius: 1.3rem;
+}
+
+.command-card button {
+  background: linear-gradient(135deg, rgba(125, 209, 255, 0.85), rgba(80, 131, 255, 0.95));
+  color: #051427;
+}
+
+.telemetry-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.telemetry-card {
+  background: rgba(8, 17, 34, 0.85);
+  border-color: rgba(125, 209, 255, 0.1);
+}
+
+.real-time-graph-chart {
+  height: 100%;
+  padding: 1rem;
+  border-radius: 1.4rem;
+}
+
+.gps-tracking-map .map-frame, .orientation-canvas, .camera-card, .error-row {
+  border-radius: 1.5rem;
+}
+
+.camera-card {
+  min-height: 240px;
+}
+
+.mission-status-card .status-grid {
+  grid-template-columns: 1fr;
+}
+
+.status-metrics {
+  grid-template-columns: 1fr;
+}
+
+.footer-status {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 1.1rem 1.2rem;
+}
+
+@media (max-width: 1180px) {
+  .dashboard-hero,
+  .dashboard-layout,
+  .top-control-bar,
+  .dashboard-grid-2,
+  .footer-status {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-layout {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .dashboard-panel {
+    padding: 1rem;
+  }
+
+  .panel-split {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .dashboard-shell {
+    padding: 1rem;
+  }
+
+  .hero-copy {
+    padding: 1.4rem;
+  }
+
+  .hero-summary {
+    display: grid;
+  }
+
+  .top-control-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .top-control-buttons {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,21 @@
+:root {
+  --bg-primary: #060913;
+  --bg-secondary: #11212d;
+  --bg-card: rgba(22, 47, 72, 0.86);
+  --bg-card-hover: rgba(40, 67, 102, 0.94);
+  --border-color: rgba(97, 178, 255, 0.24);
+  --border-focus: #7dd1ff;
+  --glass-glow: 0 0 20px rgba(97, 178, 255, 0.14);
+  --accent-cyan: #7dd1ff;
+  --accent-blue: #4d80ff;
+  --accent-green: #70ffb0;
+  --accent-yellow: #ffcc4a;
+  --accent-red: #ff6f87;
+  --font-header: 'Orbitron', sans-serif;
+  --font-body: 'Rajdhani', sans-serif;
+  --text-primary: #f5fbff;
+  --text-secondary: #b7d2ff;
+  --text-muted: #7da0bd;
+  --transition-fast: 0.14s ease;
+  --transition-normal: 0.26s cubic-bezier(0.4, 0, 0.2, 1);
+}
